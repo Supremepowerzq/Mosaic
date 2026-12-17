@@ -9,15 +9,6 @@ MOSAIC Broncho 项目与创始人张权的主页。
 - 创始人与团队介绍
 - 个人主页与联系方式
 
-## 本地预览
-
-在仓库目录运行：
-
-```bash
-python3 -m http.server 8765
-```
-
-在浏览器打开 http://localhost:8765 。
 
 ## 部署
 
